@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "生存華語 Plus — 泰生來台華語生存指南",
+  "short_name": "生存華語+",
+  "description": "專為 INTACT Base 泰國大學生打造的離線繁泰雙語生存卡、活頁槽換詞與 TOCFL A2 聽力訓練 App。",
+  "lang": "zh-Hant",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0F5C5C",
+  "background_color": "#F7F5F0",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

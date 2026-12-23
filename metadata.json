@@ -1,0 +1,6 @@
+{
+  "name": "生存華語 Plus",
+  "description": "專為透過 INTACT Base 曼谷基地來台就讀中原大學新型專班的泰國學生設計的行動優先華語生存與全銜接工具組（含三大分色方案、活頁槽、盲聽褪色測驗、中原校園處室地圖、離線百寶箱與 SOS 緊急救援面板）。",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
